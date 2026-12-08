@@ -1,0 +1,29 @@
+---
+description: Enterprise UI Guardrails, anti-AI-slop rules, semantic palette, and GPU-composited Framer Motion standards.
+globs:
+alwaysApply: true
+---
+
+# Enterprise UI Guardrails & Anti-Slop Rules
+
+Follow all loaded project skills in `.agent/skills/`:
+- `.agent/skills/enterprise-ui-guardrails/SKILL.md`
+- `.agent/skills/unslop/SKILL.md` (and `references/rtl.md`, `references/signs.md`)
+- `.agent/skills/taste-skill/SKILL.md`
+- `.agent/skills/shadcn/SKILL.md` (and `rules/styling.md`, `rules/composition.md`, `rules/forms.md`, `rules/icons.md`)
+
+## Enforced Constraints
+1. **Zero AI Clichés:** Never use purple/violet/neon gradients, decorative `backdrop-blur` glassmorphism, glowing cards, emojis in UI chrome, or marketing buzzwords.
+2. **Semantic Palette & 1px Borders:**
+   - Light canvas `#F7F7F5`, crisp card `#FFFFFF`, `1px` hairline border `#E4E4DF`, primary `#0F233C`.
+   - Dark canvas `#0D1015`, surface `#141920` (no pitch black, no neon glow).
+   - Semantic states: Emerald `#15803D` (authorized/empty), Amber `#B45309` (moderate/pending/grace), Crimson `#B91C1C` (alert/emergency/denied).
+3. **Typography & Metrics:**
+   - Arabic: `Cairo` + `IBM Plex Sans Arabic` (never apply CSS `letter-spacing` to Arabic).
+   - English: `Plus Jakarta Sans` + `Inter`.
+   - Use `tabular-nums` on all timers, GPS coordinates, occupancy metrics, and tracking IDs.
+4. **Framer Motion & Zero Layout Shift:**
+   - Animate only `transform`, `opacity`, and `filter`. Never animate `width`, `height`, `top`, `left`, or use `transition: all`.
+   - Enforce fixed container heights (`min-h-*`) and `overflow-x: hidden` / `clip` on animated sections.
+5. **shadcn/ui Discipline:**
+   - Use `flex` + `gap-*` instead of `space-x-*`/`space-y-*`, `size-*` for equal width/height, `cn()` for class merging, and semantic CSS variables instead of hardcoded color classes.
